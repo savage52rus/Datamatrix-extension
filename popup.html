@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>DataMatrix</h1>
+  
+  <label for="input">Значение:</label>
+  <textarea id="input" rows="2" placeholder="Введите текст или цифры"></textarea>
+
+  <label for="dim">Размер (px):</label>
+  <input type="range" id="dim" min="128" max="512" value="256" step="32">
+  <span id="dimVal">256</span>
+
+  <div class="buttons">
+    <button id="generate">Сгенерировать</button>
+    <button id="downloadPng" disabled>Скачать PNG</button>
+    <button id="downloadSvg" disabled>Скачать SVG</button>
+    <button id="print" disabled>Печать</button>
+  </div>
+
+  <div id="result"></div>
+  <div id="error"></div>
+
+  <script src="lib/datamatrix.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
